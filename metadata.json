@@ -1,0 +1,6 @@
+{
+  "name": "A Christmas Special Template",
+  "description": "A customizable interactive Christmas keepsake template featuring an animated opening wish, five unwrappable gifts, countdown letters, mini-games, and shareable presets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
