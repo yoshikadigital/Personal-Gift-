@@ -132,7 +132,7 @@ export function FinalLetterScene({
 
   return (
     <main
-      className="min-h-screen px-4 py-6 sm:px-8 sm:py-8 relative overflow-hidden"
+      className="min-h-[100dvh] px-3.5 pt-11 pb-8 sm:px-8 sm:py-8 relative overflow-x-clip"
       style={{
         background:
           'linear-gradient(180deg, #DCE4EE 0%, #EFE4D4 52%, #FAF7F0 100%)',
@@ -140,7 +140,7 @@ export function FinalLetterScene({
     >
       <ChristmasLightGarland className="fixed inset-x-0 top-0 w-full h-11 sm:h-14 pointer-events-none z-20 opacity-90" />
 
-      <div className="max-w-5xl mx-auto pt-8 flex flex-col gap-6 relative z-10">
+      <div className="max-w-5xl mx-auto pt-3 sm:pt-8 flex flex-col gap-5 sm:gap-6 relative z-10">
         {/* Top Bar */}
         <motion.header
           {...HEADER_ENTER}
@@ -251,7 +251,7 @@ export function FinalLetterScene({
               transition={STORYBOOK_SPRING}
               className="flex flex-col gap-6"
             >
-              <article className="comic-panel bg-[#FAF7F0] p-6 sm:p-12 relative">
+              <article className="comic-panel bg-[#FAF7F0] p-5 sm:p-12 relative">
                 {editing ? (
                   <form onSubmit={handleSaveLetter} className="flex flex-col gap-4">
                     <h2 className="font-display text-2xl font-bold text-[#1A1917]">

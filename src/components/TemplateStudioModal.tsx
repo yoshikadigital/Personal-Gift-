@@ -237,9 +237,9 @@ export function TemplateStudioModal({
             exit={{ opacity: 0, scale: 0.95, y: 10 }}
             transition={STORYBOOK_SPRING}
             onClick={(e) => e.stopPropagation()}
-            className="comic-panel bg-[#FFFDF7] rounded-2xl max-w-2xl w-full max-h-[88vh] flex flex-col overflow-hidden"
+            className="comic-panel bg-[#FFFDF7] rounded-2xl max-w-2xl w-full max-h-[92dvh] flex flex-col overflow-hidden"
           >
-            <div className="flex items-start justify-between gap-4 px-6 py-4 border-b border-[#1A1917]/15 bg-[#FAF7F0]">
+            <div className="flex items-start justify-between gap-3 px-4 py-3.5 sm:px-6 sm:py-4 border-b border-[#1A1917]/15 bg-[#FAF7F0]">
               <div>
                 <h2 className="font-display text-2xl font-bold text-[#1A1917]">
                   Template Studio
@@ -258,7 +258,7 @@ export function TemplateStudioModal({
               </button>
             </div>
 
-            <div className="px-6 py-3 border-b border-[#1A1917]/15 flex items-center gap-1 overflow-x-auto">
+            <div className="px-4 py-2.5 sm:px-6 sm:py-3 border-b border-[#1A1917]/15 flex items-center gap-1 overflow-x-auto">
               {tabs.map((t) => (
                 <button
                   key={t.id}
@@ -267,7 +267,7 @@ export function TemplateStudioModal({
                     setTab(t.id);
                     setStatus(null);
                   }}
-                  className={`px-3.5 py-1.5 text-xs font-medium rounded-lg whitespace-nowrap shrink-0 cursor-pointer ${
+                  className={`px-3.5 py-2 text-xs font-medium rounded-lg whitespace-nowrap shrink-0 cursor-pointer ${
                     tab === t.id
                       ? 'bg-[#1A1917] text-white'
                       : 'text-[#5C5852] hover:bg-[#F2ECE1]'
@@ -278,7 +278,7 @@ export function TemplateStudioModal({
               ))}
             </div>
 
-            <div className="p-6 overflow-y-auto flex-1 flex flex-col gap-4">
+            <div className="p-4 sm:p-6 overflow-y-auto flex-1 flex flex-col gap-4">
               {tab === 'basics' && (
                 <>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">

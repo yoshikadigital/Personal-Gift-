@@ -192,7 +192,7 @@ export function FriendshipComicScene({
           'A Favourite Memory',
         body:
           quickCaption.trim() ||
-          'Captured inside our Peanuts Sunday friendship strip.',
+          'Captured inside our holiday keepsake friendship strip.',
         category: 'memory',
         stamp: 'doghouse',
         newAttachments: draftAtts,

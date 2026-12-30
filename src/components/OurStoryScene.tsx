@@ -636,7 +636,7 @@ export function OurStoryScene({
 
                 <div>
                   <label className="block text-xs font-semibold mb-1">
-                    Snoopy Footnote (optional)
+                    Barnaby Footnote (optional)
                   </label>
                   <input
                     type="text"

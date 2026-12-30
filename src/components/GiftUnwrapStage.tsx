@@ -120,7 +120,7 @@ export function GiftUnwrapStage({
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.94, y: 14 }}
             transition={STORYBOOK_SPRING}
-            className="relative w-full max-w-xl comic-panel bg-[#FAF7F0] p-5 sm:p-7 overflow-hidden"
+            className="relative w-full max-w-xl max-h-[92dvh] overflow-y-auto overflow-x-hidden comic-panel bg-[#FAF7F0] p-4 sm:p-7"
           >
           {/* Golden sunburst rays radiating from the open box */}
           <AnimatePresence>
@@ -145,7 +145,7 @@ export function GiftUnwrapStage({
           </AnimatePresence>
 
           {/* Header bar */}
-          <div className="relative z-20 flex items-center justify-between gap-3 pb-3 border-b border-[#1A1917]/20">
+          <div className="relative z-20 flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-[#1A1917]/20">
             <div className="flex items-center gap-2">
               <span
                 style={{ color: gift.accentColor }}

@@ -274,8 +274,8 @@ export function SnoopyFootballScene({
           setResultTitle(topCorner ? 'TOP BINS! +4 PTS' : 'GOOOAL! +3 PTS');
           setResultSub(
             topCorner
-              ? 'Unstoppable rocket into the corner! Woodstock is losing his mind.'
-              : 'Ripples the back of the net! Cue the Snoopy happy dance.'
+              ? 'Unstoppable rocket into the corner! The winter robin is cheering wildly.'
+              : 'Ripples the back of the net! Cue Barnaby’s happy dance.'
           );
           if (nextScore > bestRef.current) {
             setBestScore(nextScore);
@@ -368,7 +368,7 @@ export function SnoopyFootballScene({
   }, [handleNextShot, handleResetGame, phase, shootAt, target.x, target.y]);
 
   return (
-    <main className="min-h-screen px-4 py-6 sm:px-8 sm:py-8 animate-scene-enter">
+    <main className="min-h-[100dvh] px-3.5 py-5 sm:px-8 sm:py-8 animate-scene-enter">
       <div className="max-w-5xl mx-auto flex flex-col gap-5">
         <header className="flex flex-wrap items-center justify-between gap-4 border-b-2 border-[#1A1917] pb-3">
           <button
@@ -434,6 +434,7 @@ export function SnoopyFootballScene({
 
         {/* Interactive Click-to-Aim Soccer Pitch */}
         <section className="comic-panel bg-[#FFFDF7] p-3 sm:p-4 flex flex-col gap-4">
+          <div className="relative">
           <div className="relative aspect-[800/440] w-full border-2 border-[#1A1917] overflow-hidden select-none">
             <svg
               ref={svgRef}
@@ -632,39 +633,61 @@ export function SnoopyFootballScene({
                 />
               ))}
 
-              {/* Woodstock Cheering on the Touchline */}
+              {/* Winter Robin Cheering on the Touchline */}
               <g
                 transform={`translate(632, ${resultGood && phase === 'result' ? 316 : 344})`}
                 className={resultGood && phase === 'result' ? 'animate-bounce' : ''}
               >
-                <path d="M-8 0 Q-12 -14 0 -16 Q12 -16 10 -2 Q10 10 -2 10 Q-10 8 -8 0 Z" fill="#F4C430" stroke="#1A1917" strokeWidth="2" />
-                <path d="M10 -8 L19 -6 L10 -2" fill="#F4C430" stroke="#1A1917" strokeWidth="1.6" />
-                <circle cx="4" cy="-8" r="1.5" fill="#1A1917" />
+                <path d="M-10 3 L-18 -1 L-16 6 Z" fill="#7C5138" stroke="#2B1C14" strokeWidth="1.6" strokeLinejoin="round" />
+                <path d="M-10 0 Q-12 -14 0 -15 Q12 -15 11 -1 Q10 10 -2 10 Q-10 8 -10 0 Z" fill="#FBF5EA" stroke="#2B1C14" strokeWidth="1.9" />
+                <path d="M-10 0 Q-12 -14 0 -15 Q8 -15 10 -7 Q2 -6 -4 1 Q-8 4 -10 0 Z" fill="#966346" stroke="#2B1C14" strokeWidth="1.4" />
+                <path d="M0 -6 Q6 -8 11 -5 Q12 3 6 8 Q0 9 -2 3 Q-2 -2 0 -6 Z" fill="#E06243" />
+                <path d="M10 -8 L19 -6 L11 -2" fill="#3B241A" stroke="#2B1C14" strokeWidth="1.3" strokeLinejoin="round" />
+                <circle cx="5" cy="-9" r="1.8" fill="#231712" />
+                <circle cx="4.5" cy="-9.5" r="0.6" fill="#FFFFFF" />
               </g>
 
-              {/* Snoopy Taking the Penalty Kick */}
+              {/* Barnaby Taking the Penalty Kick */}
               <g
                 transform={`translate(${snoopyKicked ? 356 : 334}, 348)`}
                 className="transition-transform duration-150"
               >
                 <ellipse cx="0" cy="46" rx="22" ry="6" fill="#1A1917" opacity="0.22" />
-                <ellipse cx="0" cy="18" rx="16" ry="24" fill="#FFFFFF" stroke="#1A1917" strokeWidth="2.2" />
-                <rect x="-12" y="-6" width="24" height="6" rx="3" fill="#D93829" stroke="#1A1917" strokeWidth="1.6" />
+                {/* Feathered tail */}
+                <path d="M-14 26 Q-28 16 -24 6 Q-16 14 -12 22 Z" fill="#C26A3B" stroke="#2B1C14" strokeWidth="2" strokeLinejoin="round" />
+                {/* Warm chestnut body & fluffy cream chest */}
+                <ellipse cx="0" cy="18" rx="16" ry="24" fill="#C26A3B" stroke="#2B1C14" strokeWidth="2.2" />
+                <ellipse cx="5" cy="14" rx="7" ry="12" fill="#F9EFE0" />
+                {/* Red collar & gold bell */}
+                <rect x="-12" y="-6" width="24" height="6" rx="3" fill="#D93829" stroke="#2B1C14" strokeWidth="1.6" />
+                <circle cx="4" cy="2" r="3" fill="#F4C430" stroke="#2B1C14" strokeWidth="1.2" />
+                {/* Kicking paw */}
                 <path
                   d={snoopyKicked ? 'M8 30 L42 15' : 'M6 32 L12 46'}
-                  stroke="#1A1917"
-                  strokeWidth="6"
+                  stroke="#964724"
+                  strokeWidth="6.5"
                   strokeLinecap="round"
                 />
+                {/* Chestnut cocker spaniel head */}
                 <path
                   d="M-16 -22 C-18 -38 2 -46 16 -38 C24 -34 32 -28 38 -25 C44 -20 40 -8 28 -4 C12 2 -12 0 -16 -22 Z"
-                  fill="#FFFFFF"
-                  stroke="#1A1917"
+                  fill="#C26A3B"
+                  stroke="#2B1C14"
                   strokeWidth="2.2"
                 />
-                <ellipse cx="-12" cy="-16" rx="7" ry="14" fill="#1A1917" />
+                {/* Cream muzzle */}
+                <path d="M16 -24 C26 -28 40 -26 40 -17 C40 -10 28 -4 16 -8 Z" fill="#F9EFE0" />
+                {/* Wavy chestnut floppy ear */}
+                <path
+                  d="M-6 -30 C-18 -26 -22 -10 -18 0 C-14 6 -4 4 -2 -8 C-1 -18 -2 -26 -6 -30 Z"
+                  fill="#964724"
+                  stroke="#2B1C14"
+                  strokeWidth="2"
+                  strokeLinejoin="round"
+                />
                 <ellipse cx="38" cy="-21" rx="4.5" ry="3.5" fill="#1A1917" />
-                <circle cx="14" cy="-24" r="2.2" fill="#1A1917" />
+                <circle cx="13" cy="-24" r="2.7" fill="#231712" />
+                <circle cx="12.2" cy="-24.8" r="0.9" fill="#FFFFFF" />
               </g>
 
               {/* Classic Soccer Ball */}
@@ -680,10 +703,11 @@ export function SnoopyFootballScene({
                 <line x1="-4" y1="6" x2="-9" y2="11" stroke="#1A1917" strokeWidth="1.8" />
               </g>
             </svg>
+          </div>
 
             {/* Result / Full Time Card */}
             {(phase === 'result' || phase === 'finished') && (
-              <div className="absolute inset-x-4 bottom-4 sm:inset-x-auto sm:left-1/2 sm:-translate-x-1/2 bg-[#FFFDF7]/95 border-2 border-[#1A1917] shadow-[4px_4px_0px_#1A1917] px-6 py-3.5 text-center max-w-md animate-bubble-pop">
+              <div className="mt-3 sm:mt-0 sm:absolute sm:inset-x-auto sm:bottom-4 sm:left-1/2 sm:-translate-x-1/2 bg-[#FFFDF7]/95 border-2 border-[#1A1917] shadow-[4px_4px_0px_#1A1917] px-4 py-3 sm:px-6 sm:py-3.5 text-center sm:max-w-md w-full animate-bubble-pop z-10">
                 {phase === 'result' ? (
                   <>
                     <p
@@ -705,7 +729,7 @@ export function SnoopyFootballScene({
                     </p>
                     <p className="font-hand text-lg text-[#5C5852] mt-1">
                       {goals >= 4
-                        ? 'Golden Boot winner! Snoopy is lifting the trophy!'
+                        ? 'Golden Boot winner! Barnaby is lifting the trophy!'
                         : goals >= 2
                           ? 'Great shootout! Those corners were lethal.'
                           : 'Warm up the left paw and take another shootout!'}

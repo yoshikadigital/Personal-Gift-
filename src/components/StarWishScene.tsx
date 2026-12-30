@@ -168,10 +168,10 @@ export function StarWishScene({
     ).join(' ') + ' Z';
 
   return (
-    <main className="min-h-screen px-4 py-6 sm:px-8 sm:py-8 relative overflow-hidden bg-gradient-to-b from-[#1E3148] via-[#2F4663] to-[#FAF7F0]">
+    <main className="min-h-[100dvh] px-3.5 pt-11 pb-8 sm:px-8 sm:py-8 relative overflow-x-clip bg-gradient-to-b from-[#1E3148] via-[#2F4663] to-[#FAF7F0]">
       <ChristmasLightGarland className="fixed inset-x-0 top-0 w-full h-11 sm:h-14 pointer-events-none z-20 opacity-85" />
 
-      <div className="max-w-5xl mx-auto pt-8 flex flex-col gap-6 relative z-10">
+      <div className="max-w-5xl mx-auto pt-3 sm:pt-8 flex flex-col gap-5 sm:gap-6 relative z-10">
         <motion.header
           {...HEADER_ENTER}
           className="flex flex-wrap items-center justify-between gap-4 border-b-2 border-[#FAF7F0]/30 pb-3"

@@ -9,7 +9,7 @@ interface DoodlePadProps {
 const INK_COLORS = [
   { label: 'Ink Black', hex: '#1A1917' },
   { label: 'Doghouse Red', hex: '#D93829' },
-  { label: 'Woodstock Yellow', hex: '#EAB308' },
+  { label: 'Starlight Gold', hex: '#EAB308' },
   { label: 'Sky Blue', hex: '#2563EB' },
 ];
 

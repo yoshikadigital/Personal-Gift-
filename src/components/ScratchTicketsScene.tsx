@@ -300,7 +300,7 @@ function ScratchTicketCard({
             <button
               type="button"
               onClick={() => onRedeem(ticket.id)}
-              className="px-3 py-1 bg-[#D93829] hover:bg-[#b92e21] text-white font-hand text-base border border-[#1A1917] shadow-[2px_2px_0px_#1A1917] rounded cursor-pointer"
+              className="px-4 py-2 bg-[#D93829] hover:bg-[#b92e21] text-white font-hand text-base border border-[#1A1917] shadow-[2px_2px_0px_#1A1917] rounded cursor-pointer"
             >
               Mark used
             </button>
@@ -414,10 +414,10 @@ export function ScratchTicketsScene({
   };
 
   return (
-    <main className="min-h-screen px-4 py-6 sm:px-8 sm:py-8 relative overflow-hidden">
+    <main className="min-h-[100dvh] px-3.5 pt-11 pb-8 sm:px-8 sm:py-8 relative overflow-x-clip">
       <ChristmasLightGarland className="fixed inset-x-0 top-0 w-full h-11 sm:h-14 pointer-events-none z-20 opacity-95" />
 
-      <div className="max-w-5xl mx-auto pt-8 flex flex-col gap-6 relative z-10">
+      <div className="max-w-5xl mx-auto pt-3 sm:pt-8 flex flex-col gap-5 sm:gap-6 relative z-10">
         <motion.header
           {...HEADER_ENTER}
           className="flex flex-wrap items-center justify-between gap-4 border-b-2 border-[#1A1917] pb-3"
@@ -433,7 +433,7 @@ export function ScratchTicketsScene({
 
           <div className="flex items-center gap-4">
             <span className="font-mono text-xs text-[#5C5852] tabular-nums">
-              {revealedIds.length} of {TICKETS.length} scratched
+              {revealedIds.length} of {activeTickets.length} scratched
             </span>
             {revealedIds.length > 0 && (
               <button

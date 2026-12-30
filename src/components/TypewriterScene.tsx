@@ -201,7 +201,7 @@ export function TypewriterScene({
 
           <div className="flex items-center gap-3">
             <h1 className="font-display text-2xl sm:text-3xl font-bold text-[#1A1917]">
-              Snoopy’s Typewriter Corner
+              Barnaby’s Typewriter Corner
             </h1>
             {canWrite && (
               <button
@@ -231,7 +231,7 @@ export function TypewriterScene({
             >
               <img
                 src={COMIC_ASSETS.typewriter}
-                alt="Snoopy sitting at his vintage typewriter with Woodstock perched nearby"
+                alt="Barnaby the cocker spaniel sitting at his vintage typewriter with a winter robin perched nearby"
                 referrerPolicy="no-referrer"
                 className={`w-full h-full object-cover transition-transform duration-150 ${
                   isTyping
@@ -329,7 +329,7 @@ export function TypewriterScene({
                       maxLength={15000}
                       value={draftBody}
                       onChange={(e) => setDraftBody(e.target.value)}
-                      placeholder="Write a note for Snoopy to type..."
+                      placeholder="Write a note for Barnaby to type..."
                       className="w-full px-3.5 py-2.5 text-sm font-mono leading-relaxed bg-[#FAF7F0] border border-[#1A1917]"
                     />
                   </div>
@@ -411,7 +411,7 @@ export function TypewriterScene({
                     <div className="min-h-[260px] bg-[#FAF7F0] border border-[#1A1917]/30 p-5 sm:p-7 font-mono text-[15px] leading-[1.85] text-[#1A1917] whitespace-pre-wrap relative">
                       {!hasStarted ? (
                         <span className="text-[#5C5852] italic">
-                          Click Snoopy’s typewriter or press “Type Message” to watch Snoopy write...
+                          Click Barnaby’s typewriter or press “Type Message” to watch him write...
                         </span>
                       ) : (
                         <>

@@ -541,7 +541,7 @@ export function StickerArtwork({ id }: { id: string }) {
   );
 }
 
-/** Big adorable close-up Snoopy face canvas SVG */
+/** Big adorable close-up Barnaby cocker spaniel face canvas SVG */
 export function SnoopyCloseUpFaceSvg({
   backdropId,
 }: {
@@ -555,7 +555,7 @@ export function SnoopyCloseUpFaceSvg({
       viewBox="0 0 400 360"
       className="w-full h-full select-none pointer-events-none"
       role="img"
-      aria-label="Close-up of Snoopy's smiling face ready for stickers"
+      aria-label="Close-up of Barnaby's smiling face ready for stickers"
     >
       <defs>
         <pattern
@@ -581,119 +581,154 @@ export function SnoopyCloseUpFaceSvg({
         height="332"
         rx="16"
         fill="none"
-        stroke="#1A1917"
+        stroke="#2B1C14"
         strokeWidth="1.5"
         strokeDasharray="6 6"
         opacity="0.18"
       />
 
-      {/* Neck & shoulders */}
+      {/* Neck & shoulders in warm chestnut */}
       <path
         d="M126 360 C130 302 152 278 176 270 H226 C250 278 272 302 276 360 Z"
-        fill="#FFFDF7"
-        stroke="#1A1917"
-        strokeWidth="3.8"
+        fill="#C26A3B"
+        stroke="#2B1C14"
+        strokeWidth="3.6"
         strokeLinejoin="round"
       />
+      {/* Fluffy cream chest ruff */}
+      <path
+        d="M150 300 C152 332 174 352 200 356 C226 352 248 332 250 300 Z"
+        fill="#F9EFE0"
+      />
 
-      {/* Red collar & gold tag */}
+      {/* Red collar & gold jingle bell */}
       <path
         d="M142 292 Q200 318 258 292 L262 312 Q200 338 138 312 Z"
         fill="#D93829"
-        stroke="#1A1917"
+        stroke="#2B1C14"
         strokeWidth="3.4"
         strokeLinejoin="round"
       />
       <circle
         cx="200"
         cy="326"
-        r="11"
+        r="12"
         fill="#F4C430"
-        stroke="#1A1917"
+        stroke="#2B1C14"
         strokeWidth="2.8"
       />
-      <circle cx="197" cy="323" r="2.6" fill="#FFF7C7" />
+      <line x1="191" y1="328" x2="209" y2="328" stroke="#2B1C14" strokeWidth="2.2" strokeLinecap="round" />
+      <circle cx="196" cy="322" r="2.6" fill="#FFF7C7" />
 
-      {/* Back ear (right side subtle ear peeking slightly behind face) */}
+      {/* Left long wavy chestnut cocker spaniel ear */}
       <path
-        d="M276 116 C312 132 328 192 314 234 C306 254 282 246 280 212 C278 186 274 148 276 116 Z"
-        fill="#1A1917"
+        d="M116 92 C66 106 38 164 48 214 C38 242 54 278 86 278 C114 278 128 246 126 204 C124 164 122 124 116 92 Z"
+        fill="#964724"
+        stroke="#2B1C14"
+        strokeWidth="3.8"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M90 132 C72 158 76 184 66 212 C60 230 68 252 84 256"
+        fill="none"
+        stroke="#5E2912"
+        strokeWidth="3"
+        strokeLinecap="round"
+        opacity="0.68"
       />
 
-      {/* Big adorable close-up Snoopy head (plenty of cheek, forehead & chin space for stickers!) */}
+      {/* Right long wavy chestnut cocker spaniel ear */}
       <path
-        d="M84 196
-           C76 102 132 42 206 48
-           C264 52 296 86 306 122
-           C338 132 356 164 342 198
-           C326 236 282 268 232 276
-           C164 286 92 262 84 196 Z"
-        fill="#FFFDF7"
-        stroke="#1A1917"
+        d="M284 92 C334 106 362 164 352 214 C362 242 346 278 314 278 C286 278 272 246 274 204 C276 164 278 124 284 92 Z"
+        fill="#964724"
+        stroke="#2B1C14"
+        strokeWidth="3.8"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M310 132 C328 158 324 184 334 212 C340 230 332 252 316 256"
+        fill="none"
+        stroke="#5E2912"
+        strokeWidth="3"
+        strokeLinecap="round"
+        opacity="0.68"
+      />
+
+      {/* Big adorable close-up Barnaby head (plenty of forehead & cheek space for stickers!) */}
+      <path
+        d="M98 186
+           C92 98 140 44 200 44
+           C260 44 308 98 302 186
+           C298 252 254 286 200 286
+           C146 286 102 252 98 186 Z"
+        fill="#C26A3B"
+        stroke="#2B1C14"
         strokeWidth="4.2"
         strokeLinejoin="round"
       />
+      {/* Fluffy little forehead hair tufts */}
+      <path
+        d="M178 46 Q188 30 198 44 Q206 28 216 44 Q224 34 228 48"
+        fill="#C26A3B"
+        stroke="#2B1C14"
+        strokeWidth="3.2"
+        strokeLinejoin="round"
+      />
 
-      {/* Classic floppy velvety black ear on the left */}
-      <path
-        d="M112 102
-           C76 128 58 194 74 246
-           C84 274 118 276 128 242
-           C138 206 132 136 112 102 Z"
-        fill="#1A1917"
-      />
-      {/* Subtle sheen stroke on ear */}
-      <path
-        d="M92 152 C82 178 82 204 88 224"
-        fill="none"
-        stroke="#46433E"
-        strokeWidth="3.5"
-        strokeLinecap="round"
-        opacity="0.55"
-      />
+      {/* Warm cream muzzle patch */}
+      <ellipse cx="200" cy="216" rx="68" ry="48" fill="#F9EFE0" />
 
       {/* Sweet rosy cheek blush hints */}
-      <ellipse cx="164" cy="204" rx="18" ry="10" fill="#FFB8CE" opacity="0.45" />
-      <ellipse cx="268" cy="200" rx="15" ry="9" fill="#FFB8CE" opacity="0.45" />
+      <ellipse cx="136" cy="196" rx="18" ry="10" fill="#FFB8CE" opacity="0.48" />
+      <ellipse cx="264" cy="196" rx="18" ry="10" fill="#FFB8CE" opacity="0.48" />
 
-      {/* Expressive dark eyes + cute arched eyebrows */}
-      <ellipse cx="186" cy="146" rx="8.5" ry="13.5" fill="#1A1917" />
-      <ellipse cx="183.5" cy="141" rx="2.8" ry="4" fill="#FFFFFF" opacity="0.72" />
-      <ellipse cx="232" cy="144" rx="7.8" ry="12.5" fill="#1A1917" />
-      <ellipse cx="230" cy="139.5" rx="2.5" ry="3.5" fill="#FFFFFF" opacity="0.72" />
-
+      {/* Raised warm expressive eyebrows */}
       <path
-        d="M170 116 Q186 105 202 114"
+        d="M140 116 Q160 104 178 114"
         fill="none"
-        stroke="#1A1917"
-        strokeWidth="3.2"
+        stroke="#5E2912"
+        strokeWidth="3.6"
         strokeLinecap="round"
       />
       <path
-        d="M218 115 Q232 106 245 114"
+        d="M222 114 Q240 104 260 116"
         fill="none"
-        stroke="#1A1917"
-        strokeWidth="3"
+        stroke="#5E2912"
+        strokeWidth="3.6"
         strokeLinecap="round"
       />
 
-      {/* Glossy round button nose */}
-      <ellipse cx="326" cy="160" rx="23" ry="18" fill="#1A1917" />
-      <ellipse cx="318" cy="153" rx="6.5" ry="4.2" fill="#FFFFFF" opacity="0.75" />
+      {/* Big glossy dark brown eyes with double sparkle catchlights */}
+      <ellipse cx="158" cy="150" rx="17" ry="20" fill="#231712" />
+      <circle cx="152" cy="142" r="6" fill="#FFFFFF" />
+      <circle cx="164" cy="158" r="3" fill="#FFFFFF" opacity="0.82" />
+      <ellipse cx="242" cy="150" rx="17" ry="20" fill="#231712" />
+      <circle cx="236" cy="142" r="6" fill="#FFFFFF" />
+      <circle cx="248" cy="158" r="3" fill="#FFFFFF" opacity="0.82" />
 
-      {/* Big happy Snoopy smile */}
+      {/* Shiny black button nose */}
+      <ellipse cx="200" cy="192" rx="22" ry="16" fill="#1A1917" />
+      <ellipse cx="192" cy="186" rx="6.5" ry="4" fill="#FFFFFF" opacity="0.72" />
+
+      {/* Happy open-mouth smile with little pink tongue */}
       <path
-        d="M196 226 Q244 256 298 220"
-        fill="none"
-        stroke="#1A1917"
-        strokeWidth="3.8"
-        strokeLinecap="round"
-      />
-      <path
-        d="M190 220 Q196 226 192 234"
-        fill="none"
-        stroke="#1A1917"
+        d="M168 222 Q200 258 232 222 Z"
+        fill="#3A1B17"
+        stroke="#2B1C14"
         strokeWidth="2.8"
+        strokeLinejoin="round"
+      />
+      <path
+        d="M185 234 C185 256 215 256 215 234 Z"
+        fill="#F08A9B"
+        stroke="#2B1C14"
+        strokeWidth="2"
+      />
+      <path
+        d="M162 218 Q182 230 200 212 Q218 230 238 218"
+        fill="none"
+        stroke="#2B1C14"
+        strokeWidth="3.4"
         strokeLinecap="round"
       />
     </svg>
@@ -1024,8 +1059,8 @@ export function SnoopyStickerStudio({
                   ? 'Drop to stick right here!'
                   : 'Release outside to peel off'
                 : overCanvas
-                  ? 'Drop right on Snoopy’s face!'
-                  : 'Drag onto Snoopy’s face'}
+                  ? 'Drop right on Barnaby’s face!'
+                  : 'Drag onto Barnaby’s face'}
             </div>
           )}
         </div>
@@ -1120,7 +1155,7 @@ export function SnoopyStickerStudio({
         ) : (
           <div className="bg-[#FAF7F0] border-[1.5px] border-[#1A1917] px-4 py-2.5 min-h-[48px] flex items-center">
             <p className="font-hand text-lg text-[#1A1917] leading-snug">
-              Drag any sticker onto Snoopy&apos;s face! Drag a placed sticker to move it anywhere, or drag it off the edge to peel it off.
+              Drag any sticker onto Barnaby&apos;s face! Drag a placed sticker to move it anywhere, or drag it off the edge to peel it off.
             </p>
           </div>
         )}
@@ -1166,7 +1201,7 @@ export function SnoopyStickerStudio({
       <aside className="lg:col-span-5 flex flex-col gap-5">
         <section className="comic-panel bg-[#FAF7F0] p-4 sm:p-5 flex flex-col gap-4">
           <p className="text-xs font-mono text-[#5C5852]">
-            Pick a sticker sheet and drag straight onto Snoopy&apos;s cheeks, ears, forehead, or nose.
+            Pick a sticker sheet and drag straight onto Barnaby&apos;s cheeks, ears, forehead, or nose.
           </p>
 
           <div className="grid grid-cols-3 gap-1.5">

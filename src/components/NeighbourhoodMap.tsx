@@ -113,10 +113,10 @@ export function NeighbourhoodMap({
   };
 
   return (
-    <main className="min-h-screen px-4 py-6 sm:px-8 sm:py-8 relative overflow-hidden">
+    <main className="min-h-[100dvh] px-3.5 pt-11 pb-8 sm:px-8 sm:py-8 relative overflow-x-clip">
       <ChristmasLightGarland className="fixed inset-x-0 top-0 w-full h-11 sm:h-14 pointer-events-none z-20 opacity-95" />
 
-      <div className="max-w-6xl mx-auto pt-8 flex flex-col gap-6 relative z-10">
+      <div className="max-w-6xl mx-auto pt-3 sm:pt-8 flex flex-col gap-5 sm:gap-6 relative z-10">
         {/* Clean Editorial Masthead */}
         <motion.header
           {...HEADER_ENTER}
@@ -146,7 +146,7 @@ export function NeighbourhoodMap({
               <button
                 type="button"
                 onClick={onOpenCustomizer}
-                className="comic-btn-primary px-4 py-1.5 text-xs font-semibold rounded whitespace-nowrap shrink-0 cursor-pointer"
+                className="comic-btn-primary px-4 py-2 text-xs font-semibold rounded whitespace-nowrap shrink-0 cursor-pointer"
               >
                 Customize
               </button>
@@ -395,7 +395,7 @@ export function NeighbourhoodMap({
                         playPaperRustle();
                         onSelectScene(corner.id);
                       }}
-                      className="px-3 py-1 text-xs font-medium bg-[#FAF7F0] hover:bg-[#FFF8DF] border border-[#1A1917] cursor-pointer transition-colors"
+                      className="px-3.5 py-2 text-xs font-medium bg-[#FAF7F0] hover:bg-[#FFF8DF] border border-[#1A1917] cursor-pointer transition-colors"
                     >
                       {corner.label}
                     </button>

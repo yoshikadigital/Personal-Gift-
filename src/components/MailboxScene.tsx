@@ -429,7 +429,7 @@ export function MailboxScene({
               <button
                 type="button"
                 onClick={handleWoodstockTap}
-                aria-label="Woodstock sorting mail"
+                aria-label="Winter robin sorting mail"
                 className="shrink-0 cursor-pointer hover:scale-110 transition-transform"
               >
                 <WoodstockFlutter className="w-10 h-9" />
@@ -611,7 +611,7 @@ export function MailboxScene({
                     {peekEnvelope.title}
                   </h2>
                   <p className="font-hand text-lg text-[#5C5852] mt-2 leading-snug">
-                    Woodstock says this envelope is officially stamped for {peekEnvelope.dayLabel}—want to save the surprise or break the wax seal early?
+                    The winter robin says this envelope is officially stamped for {peekEnvelope.dayLabel}—want to save the surprise or break the wax seal early?
                   </p>
                 </div>
                 <div className="flex flex-wrap items-center justify-center gap-3 pt-1">

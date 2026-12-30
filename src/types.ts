@@ -6,10 +6,10 @@ import pupSnowglobeImg from './assets/images/pup_snowglobe.webp';
 import pupStarryImg from './assets/images/pup_starry.webp';
 import pupTicketsImg from './assets/images/pup_tickets.webp';
 import pupTreatsImg from './assets/images/pup_treats.webp';
-import sceneMusicRecordImg from './assets/images/scene_music_record.webp';
-import stampFlyingAceImg from './assets/images/stamp_aviator.webp';
-import stampSuppertimeImg from './assets/images/stamp_celebration.webp';
-import stampTypewriterImg from './assets/images/stamp_typewriter.webp';
+import sceneMusicRecordImg from './assets/images/pup_music_record_1798643344762.jpg';
+import stampFlyingAceImg from './assets/images/pup_stamp_aviator_1798643345760.jpg';
+import stampSuppertimeImg from './assets/images/pup_stamp_celebration_1798643345952.jpg';
+import stampTypewriterImg from './assets/images/pup_stamp_typewriter_1798643346425.jpg';
 
 export type EditionTheme =
   | 'doghouse-red'

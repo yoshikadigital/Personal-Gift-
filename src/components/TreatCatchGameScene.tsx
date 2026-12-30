@@ -535,10 +535,10 @@ export function TreatCatchGameScene({
           : 'Warm-up round complete';
 
   return (
-    <main className="min-h-screen px-4 py-6 sm:px-8 sm:py-8 relative overflow-hidden">
+    <main className="min-h-[100dvh] px-3.5 pt-11 pb-6 sm:px-8 sm:py-8 relative overflow-x-clip">
       <ChristmasLightGarland className="fixed inset-x-0 top-0 w-full h-11 sm:h-14 pointer-events-none z-20 opacity-95" />
 
-      <div className="max-w-4xl mx-auto pt-8 flex flex-col gap-5 relative z-10">
+      <div className="max-w-4xl mx-auto pt-2 sm:pt-8 flex flex-col gap-4 sm:gap-5 relative z-10">
         <motion.header
           {...HEADER_ENTER}
           className="flex flex-wrap items-center justify-between gap-4 border-b-2 border-[#1A1917] pb-3"
@@ -614,7 +614,7 @@ export function TreatCatchGameScene({
             ref={arenaRef}
             onPointerMove={moveByPointer}
             onPointerDown={moveByPointer}
-            className={`relative w-full h-[390px] sm:h-[430px] border-2 border-[#1A1917] rounded-lg overflow-hidden select-none touch-none transition-colors duration-500 ${
+            className={`relative w-full h-[52dvh] min-h-[300px] max-h-[430px] sm:h-[430px] border-2 border-[#1A1917] rounded-lg overflow-hidden select-none touch-none transition-colors duration-500 ${
               isRush
                 ? 'bg-gradient-to-b from-[#F5E0B0] via-[#FAF1DA] to-[#FFFDF7]'
                 : 'bg-gradient-to-b from-[#DCE6F0] via-[#F4EEE2] to-[#FFFDF7]'
@@ -734,7 +734,7 @@ export function TreatCatchGameScene({
                         Stars (+5 & +2s) · Bells (+3) · Cookies (+2) · Dodge coal (-2)
                       </p>
                       <p className="font-mono text-[11px] text-[#5C5852]/80">
-                        Drag, move mouse, or use ← → keys
+                        Slide your finger, drag, or use ← → keys
                       </p>
                     </div>
                   ) : (

@@ -17,32 +17,64 @@ export function ComicCloud({ className = '' }: { className?: string }) {
 export function WoodstockFlutter({ className = '' }: { className?: string }) {
   return (
     <svg viewBox="0 0 72 64" fill="none" aria-hidden="true" className={className}>
-      {/* Flutter motion lines */}
-      <path d="M10 24C14 19 19 18 22 20" stroke="#1A1917" strokeWidth="1.8" strokeLinecap="round" />
-      <path d="M52 18C56 17 61 20 62 24" stroke="#1A1917" strokeWidth="1.8" strokeLinecap="round" />
-      {/* Yellow body & head */}
+      {/* Gentle flutter motion lines */}
+      <path d="M9 22C13 17 18 16 22 18" stroke="#3B241A" strokeWidth="1.6" strokeLinecap="round" opacity="0.65" />
+      <path d="M52 17C56 16 61 19 63 23" stroke="#3B241A" strokeWidth="1.6" strokeLinecap="round" opacity="0.65" />
+      {/* Tail feathers */}
       <path
-        d="M31 24C28 19 31 12 37 12C43 12 48 16 48 22C53 23 56 26 53 30C49 33 44 33 41 33C41 39 43 45 38 49C33 51 28 47 29 41C29 37 31 34 29 31C26 29 27 25 31 24Z"
-        fill="#F4C430"
-        stroke="#1A1917"
-        strokeWidth="2.2"
+        d="M21 36 L8 31 C7 34 8 37 10 39 L20 41 Z"
+        fill="#7C5138"
+        stroke="#2B1C14"
+        strokeWidth="2"
         strokeLinejoin="round"
       />
-      {/* Hair tufts */}
-      <path d="M35 12L32 7M38 12L39 6M41 13L45 9" stroke="#1A1917" strokeWidth="2" strokeLinecap="round" />
-      {/* Wing */}
+      {/* Plump cream winter robin body & chestnut head */}
       <path
-        d="M30 34C22 30 18 35 22 39C25 42 30 39 31 36"
-        fill="#F4C430"
-        stroke="#1A1917"
+        d="M20 38 C20 26 27 16 39 16 C48 16 53 23 52 33 C51 44 42 50 32 49 C24 48 20 44 20 38 Z"
+        fill="#FBF5EA"
+        stroke="#2B1C14"
         strokeWidth="2.1"
         strokeLinejoin="round"
       />
-      {/* Eye & smile */}
-      <circle cx="40" cy="20" r="1.7" fill="#1A1917" />
-      <path d="M42 25C45 25 49 24 51 23" stroke="#1A1917" strokeWidth="1.8" strokeLinecap="round" />
-      {/* Feet */}
-      <path d="M33 49L31 55M37 49L39 55" stroke="#1A1917" strokeWidth="2" strokeLinecap="round" />
+      {/* Warm chestnut crown & back */}
+      <path
+        d="M20 37 C20 25 28 16 39 16 C45 16 49 19 51 23 C45 25 40 28 36 33 C31 39 26 42 20 41 Z"
+        fill="#966346"
+        stroke="#2B1C14"
+        strokeWidth="1.8"
+        strokeLinejoin="round"
+      />
+      {/* Cozy robin red-orange breast */}
+      <path
+        d="M36 33 C39 26 45 23 51 23 C53 29 52 36 47 41 C43 45 38 45 35 42 C34 39 34 36 36 33 Z"
+        fill="#E06243"
+        stroke="#2B1C14"
+        strokeWidth="1.4"
+        strokeLinejoin="round"
+        opacity="0.92"
+      />
+      {/* Fluttering raised chestnut wing */}
+      <path
+        d="M33 31 C28 21 22 14 15 15 C16 21 20 28 26 33 C29 35 32 34 33 31 Z"
+        fill="#B07A57"
+        stroke="#2B1C14"
+        strokeWidth="2"
+        strokeLinejoin="round"
+      />
+      <path d="M21 19 L28 29 M25 18 L30 27" stroke="#5E3A24" strokeWidth="1.3" strokeLinecap="round" opacity="0.7" />
+      {/* Tiny beak */}
+      <path
+        d="M52 24 L59 26 L52 28.5 Z"
+        fill="#3B241A"
+        stroke="#2B1C14"
+        strokeWidth="1.4"
+        strokeLinejoin="round"
+      />
+      {/* Glossy expressive eye */}
+      <circle cx="45.5" cy="22.5" r="2.3" fill="#231712" />
+      <circle cx="44.8" cy="21.7" r="0.8" fill="#FFFFFF" />
+      {/* Delicate twig legs */}
+      <path d="M31 49 L29 56 M31 56 L26 57 M37 49 L39 56 M39 56 L44 56.5" stroke="#2B1C14" strokeWidth="1.8" strokeLinecap="round" />
     </svg>
   );
 }

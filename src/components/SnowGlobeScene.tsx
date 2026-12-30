@@ -159,13 +159,13 @@ export function SnowGlobeScene({
 
   return (
     <main
-      className={`min-h-screen px-4 py-6 sm:px-8 sm:py-8 relative overflow-hidden transition-colors duration-700 ${
+      className={`min-h-[100dvh] px-3.5 pt-11 pb-8 sm:px-8 sm:py-8 relative overflow-x-clip transition-colors duration-700 ${
         nightMode ? 'bg-[#1D2B3D]' : 'bg-[#FAF7F0]'
       }`}
     >
       <ChristmasLightGarland className="fixed inset-x-0 top-0 w-full h-11 sm:h-14 pointer-events-none z-20 opacity-90" />
 
-      <div className="max-w-4xl mx-auto pt-8 flex flex-col gap-6 relative z-10">
+      <div className="max-w-4xl mx-auto pt-3 sm:pt-8 flex flex-col gap-5 sm:gap-6 relative z-10">
         {/* Top Bar */}
         <motion.header
           {...HEADER_ENTER}
@@ -217,7 +217,7 @@ export function SnowGlobeScene({
                 nightMode ? 'text-[#DCE5F0]' : 'text-[#5C5852]'
               }`}
             >
-              Tap the glass or hit Shake to swirl the snow around Figo
+              Tap the glass or hit Shake to swirl the snow around Barnaby
             </p>
           </div>
 
@@ -241,7 +241,7 @@ export function SnowGlobeScene({
               type="button"
               onClick={handleShake}
               aria-label="Shake Barnaby's snow globe"
-              className="relative w-[290px] h-[290px] sm:w-[360px] sm:h-[360px] rounded-full border-[4px] border-[#1A1917] shadow-[0_14px_34px_rgba(26,25,23,0.22)] overflow-hidden bg-[#F7F2E6] cursor-pointer group focus-visible:outline-2 focus-visible:outline-[#D93829]"
+              className="relative w-[min(82vw,290px)] h-[min(82vw,290px)] sm:w-[360px] sm:h-[360px] rounded-full border-[4px] border-[#1A1917] shadow-[0_14px_34px_rgba(26,25,23,0.22)] overflow-hidden bg-[#F7F2E6] cursor-pointer group focus-visible:outline-2 focus-visible:outline-[#D93829]"
             >
               {/* Hand-sketched Barnaby inside the snowy scene */}
               <img
@@ -297,7 +297,7 @@ export function SnowGlobeScene({
             </button>
 
             {/* Carved Walnut Pedestal Base */}
-            <div className="relative -mt-6 z-20 w-[264px] sm:w-[318px] flex flex-col items-center">
+            <div className="relative -mt-6 z-20 w-[min(74vw,264px)] sm:w-[318px] flex flex-col items-center">
               <div className="w-[82%] h-5 bg-[#4D2E1A] border-[3px] border-[#1A1917] rounded-t-xl shadow-inner" />
               <div className="w-full px-5 py-4 bg-gradient-to-b from-[#6E4226] to-[#4A2B17] border-[3px] border-[#1A1917] rounded-b-2xl rounded-t-md shadow-[4px_6px_0px_#1A1917] flex flex-col items-center gap-2">
                 {/* Brass Engraved Plaque */}

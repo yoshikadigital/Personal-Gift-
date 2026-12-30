@@ -77,12 +77,13 @@ export function OpeningScene({
   const cleanName = honoreeName.trim();
   const hasName = cleanName.length > 0 && cleanName.toLowerCase() !== 'you';
 
-  // Smoothly grow the Yes button every time No is clicked!
-  const yesScale = Math.min(1 + noCount * 0.24, 2.35);
-  const yesPadX = Math.min(34 + noCount * 10, 86);
-  const yesPadY = Math.min(14 + noCount * 5, 36);
-  const yesFontSize = Math.min(20 + noCount * 3.5, 40);
-  const noScale = Math.max(1 - noCount * 0.08, 0.62);
+  // Smoothly grow the Yes button every time No is clicked, clamped for phones!
+  const isCompactViewport = typeof window !== 'undefined' && window.innerWidth < 480;
+  const yesScale = Math.min(1 + noCount * (isCompactViewport ? 0.14 : 0.24), isCompactViewport ? 1.55 : 2.35);
+  const yesPadX = Math.min(28 + noCount * (isCompactViewport ? 6 : 10), isCompactViewport ? 54 : 86);
+  const yesPadY = Math.min(12 + noCount * (isCompactViewport ? 3 : 5), isCompactViewport ? 24 : 36);
+  const yesFontSize = Math.min(19 + noCount * (isCompactViewport ? 2 : 3.5), isCompactViewport ? 28 : 40);
+  const noScale = Math.max(1 - noCount * 0.08, 0.7);
 
   const activeNoLabel = NO_PROMPTS[Math.min(noCount, NO_PROMPTS.length - 1)];
   const activeFigoLine = FIGO_LINES[Math.min(noCount, FIGO_LINES.length - 1)];
@@ -154,7 +155,7 @@ export function OpeningScene({
       : 'Hand-sketched Barnaby the reddish-brown cocker spaniel in a cheerful play-bow pose wearing a tiny red Santa hat';
 
   return (
-    <main className="min-h-[100dvh] flex flex-col items-center justify-center px-4 py-6 sm:px-8 relative overflow-hidden">
+    <main className="min-h-[100dvh] flex flex-col items-center justify-center px-3.5 pt-12 pb-6 sm:px-8 sm:py-6 relative overflow-x-clip">
       {/* Subtle twinkling top light garland across the viewport */}
       <ChristmasLightGarland className="fixed inset-x-0 top-0 w-full h-11 sm:h-14 pointer-events-none z-20" />
 
@@ -162,21 +163,21 @@ export function OpeningScene({
         initial={{ opacity: 0, y: 20, scale: 0.97 }}
         animate={{ opacity: 1, y: 0, scale: 1 }}
         transition={STORYBOOK_SPRING}
-        className="w-full max-w-3xl flex flex-col items-center gap-5 pt-6 relative z-10"
+        className="w-full max-w-3xl flex flex-col items-center gap-4 sm:gap-5 pt-2 sm:pt-6 relative z-10"
       >
         {/* Minimal Comic Header */}
         <motion.div
           {...HEADER_ENTER}
-          className="w-full flex items-center justify-between gap-4 text-xs font-mono uppercase tracking-[0.18em] text-[#5C5852] border-b border-[#1A1917]/20 pb-2"
+          className="w-full flex flex-wrap items-center justify-between gap-x-4 gap-y-1.5 text-[11px] sm:text-xs font-mono uppercase tracking-[0.14em] sm:tracking-[0.18em] text-[#5C5852] border-b border-[#1A1917]/20 pb-2"
         >
-          <span>Christmas Special · Holiday Gift Box</span>
-          <div className="flex items-center gap-4">
+          <span>Christmas Special · Gift Box</span>
+          <div className="flex items-center gap-3 sm:gap-4">
             <span>{hasName ? `For ${cleanName}` : 'December 25'}</span>
             {onOpenCustomizer && (
               <button
                 type="button"
                 onClick={onOpenCustomizer}
-                className="text-[#1A1917] hover:text-[#D93829] underline underline-offset-4 cursor-pointer normal-case font-sans font-semibold tracking-normal"
+                className="text-[#1A1917] hover:text-[#D93829] underline underline-offset-4 cursor-pointer normal-case font-sans font-semibold tracking-normal py-0.5"
               >
                 Customize
               </button>
@@ -341,7 +342,7 @@ export function OpeningScene({
                   </div>
 
                   {/* Interactive Yes (grows bigger & bigger!) / No buttons */}
-                  <div className="flex flex-wrap items-center justify-center gap-4 pt-2 min-h-[112px] w-full">
+                  <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-4 pt-2 min-h-[100px] sm:min-h-[112px] w-full max-w-full">
                     <motion.button
                       type="button"
                       onClick={handleClickYes}
@@ -360,7 +361,7 @@ export function OpeningScene({
                       }}
                       whileTap={{ scale: yesScale * 0.94 }}
                       transition={STORYBOOK_SPRING_BOUNCY}
-                      className="relative overflow-hidden bg-[#D93829] hover:bg-[#C22F21] text-white font-hand font-bold leading-none border-2 border-[#1A1917] shadow-[4px_4px_0px_#1A1917] hover:shadow-[6px_6px_0px_#1A1917] rounded-2xl cursor-pointer z-20 whitespace-nowrap"
+                      className="relative overflow-hidden bg-[#D93829] hover:bg-[#C22F21] text-white font-hand font-bold leading-none border-2 border-[#1A1917] shadow-[4px_4px_0px_#1A1917] hover:shadow-[6px_6px_0px_#1A1917] rounded-2xl cursor-pointer z-20 whitespace-nowrap max-w-[92%]"
                     >
                       {/* Glossy holiday shimmer sweep */}
                       <span
@@ -378,7 +379,7 @@ export function OpeningScene({
                       onClick={handleClickNo}
                       animate={{
                         scale: noScale,
-                        x: noCount > 0 ? (noCount % 2 === 0 ? -8 : 8) : 0,
+                        x: noCount > 0 ? (noCount % 2 === 0 ? -6 : 6) : 0,
                       }}
                       whileHover={{ scale: noScale * 1.05 }}
                       whileTap={{ scale: noScale * 0.9, rotate: -6 }}
@@ -387,7 +388,7 @@ export function OpeningScene({
                         stiffness: 320,
                         damping: 18,
                       }}
-                      className="bg-[#FAF7F0] hover:bg-[#F2ECE1] text-[#5C5852] font-hand text-lg sm:text-xl px-5 py-2.5 border-2 border-[#1A1917] shadow-[2.5px_2.5px_0px_#1A1917] rounded-xl cursor-pointer whitespace-nowrap z-10"
+                      className="bg-[#FAF7F0] hover:bg-[#F2ECE1] text-[#5C5852] font-hand text-lg sm:text-xl px-5 py-2.5 border-2 border-[#1A1917] shadow-[2.5px_2.5px_0px_#1A1917] rounded-xl cursor-pointer whitespace-nowrap z-10 max-w-full"
                     >
                       {activeNoLabel}
                     </motion.button>

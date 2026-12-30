@@ -155,7 +155,7 @@ export function MusicCornerScene({
             >
               <img
                 src={COMIC_ASSETS.peanutsMusic}
-                alt="Snoopy happily dancing beside a vintage record player with Woodstock flying above musical notes"
+                alt="Barnaby the cocker spaniel happily dancing beside a vintage record player with a winter robin flying above musical notes"
                 referrerPolicy="no-referrer"
                 className={`w-full h-full object-cover scale-[1.08] transition-transform duration-200 ${
                   dancing ? 'animate-snoopy-dance' : 'group-hover:scale-[1.1]'
@@ -197,7 +197,7 @@ export function MusicCornerScene({
                 <span className="font-hand text-lg text-[#1A1917]">
                   {dancing
                     ? trackSide === 'A'
-                      ? 'Snoopy is dancing!'
+                      ? 'Barnaby is dancing!'
                       : 'Winter music box spinning...'
                     : controlsOpen
                       ? 'Tap record player to spin'
@@ -428,7 +428,7 @@ export function MusicCornerScene({
                       {dancing
                         ? customEmbed || hasDirectAudio
                           ? 'Look at those happy feet go!'
-                          : 'Snoopy is dancing! Add your favorite song link anytime.'
+                          : 'Barnaby is dancing! Add your favorite song link anytime.'
                         : 'Drop the needle to dance, or link your own song in Choose Song.'}
                     </p>
                   </div>

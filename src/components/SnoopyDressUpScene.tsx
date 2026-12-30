@@ -84,18 +84,18 @@ const HATS: Array<{ id: HatId; label: string; quip: string }> = [
 ];
 
 const EYEWEAR: Array<{ id: EyewearId; label: string; quip: string }> = [
-  { id: 'shades', label: 'Joe Cool', quip: 'The coolest beagle on the entire block.' },
-  { id: 'round', label: 'Gold Glasses', quip: 'Ready to write a dark and stormy masterpiece.' },
+  { id: 'shades', label: 'Cool Shades', quip: 'The coolest pup on the entire snowy block.' },
+  { id: 'round', label: 'Gold Glasses', quip: 'Ready to write a warm holiday masterpiece.' },
   { id: 'hearts', label: 'Heart Shades', quip: 'Everything looks twice as sweet through these!' },
   { id: 'none', label: 'No Glasses', quip: 'Clear eyes, happy nose.' },
 ];
 
 const SCARVES: Array<{ id: ScarfId; label: string; quip: string }> = [
-  { id: 'ace-scarf', label: 'Ace Scarf', quip: 'Billowing dramatically in the invisible wind!' },
+  { id: 'ace-scarf', label: 'Ace Scarf', quip: 'Billowing dramatically in the winter breeze!' },
   { id: 'plaid', label: 'Plaid Scarf', quip: 'Warm tartan knit for December mornings.' },
-  { id: 'bowtie', label: 'Bow Tie', quip: 'Dapper enough for the fancy supper dish.' },
-  { id: 'bandana', label: 'Bandana', quip: 'Ready for a sunny picnic adventure.' },
-  { id: 'none', label: 'Red Collar', quip: 'Timeless everyday beagle style.' },
+  { id: 'bowtie', label: 'Bow Tie', quip: 'Dapper enough for the holiday feast.' },
+  { id: 'bandana', label: 'Bandana', quip: 'Ready for a crisp winter walk.' },
+  { id: 'none', label: 'Red Collar', quip: 'Timeless everyday Barnaby style.' },
 ];
 
 const OUTFITS: Array<{ id: OutfitId; label: string; quip: string }> = [
@@ -103,8 +103,8 @@ const OUTFITS: Array<{ id: OutfitId; label: string; quip: string }> = [
   { id: 'vest', label: 'Puffer Vest', quip: 'Maximum puff, maximum warmth.' },
   { id: 'varsity', label: 'Varsity Jacket', quip: 'Captain of the neighbourhood team!' },
   { id: 'jersey', label: 'Soccer Kit', quip: 'Number 10—ready for the shootout!' },
-  { id: 'cape', label: 'Hero Cape', quip: 'Faster than a speeding supper bowl!' },
-  { id: 'none', label: 'No Outfit', quip: 'Classic white coat and one lucky spot.' },
+  { id: 'cape', label: 'Hero Cape', quip: 'Faster than a speeding sleigh!' },
+  { id: 'none', label: 'No Outfit', quip: 'Soft chestnut coat and fluffy cream chest.' },
 ];
 
 const PROPS: Array<{ id: PropId; label: string; quip: string }> = [
@@ -112,8 +112,8 @@ const PROPS: Array<{ id: PropId; label: string; quip: string }> = [
   { id: 'cupcake', label: 'Cupcake', quip: 'Swirled pink frosting, sprinkles & a festive flame.' },
   { id: 'flowers', label: 'Daisies', quip: 'Wrapped fresh in brown paper just for you.' },
   { id: 'cocoa', label: 'Hot Cocoa', quip: 'Three marshmallows minimum. Non-negotiable.' },
-  { id: 'woodstock', label: 'Woodstock', quip: 'Best co-pilot in comic strip history.' },
-  { id: 'none', label: 'Empty Paws', quip: 'Free for maximum jazz-paw happy dances.' },
+  { id: 'woodstock', label: 'Winter Robin', quip: 'Best feathered co-pilot for every snowy adventure.' },
+  { id: 'none', label: 'Empty Paws', quip: 'Free for maximum happy-pup dances.' },
 ];
 
 const BACKDROPS: Array<{ id: BackdropId; label: string; sky: string; ground: string }> = [
@@ -392,12 +392,24 @@ function PropArtwork({ id }: { id: PropId }) {
   if (id === 'woodstock') {
     return (
       <g>
-        <path d="M-6 2 C-12 -14 2 -18 10 -8 C14 -2 10 10 -2 11 C-8 11 -10 8 -6 2 Z" fill="#F4C430" stroke="#1A1917" strokeWidth="2.1" />
-        <path d="M10 -8 L20 -6 L11 -1" fill="#F4C430" stroke="#1A1917" strokeWidth="1.6" strokeLinejoin="round" />
-        <circle cx="4" cy="-8" r="1.6" fill="#1A1917" />
-        <path d="M-2 -14 L-6 -22 M2 -15 L2 -23 M6 -13 L10 -20" stroke="#1A1917" strokeWidth="1.8" strokeLinecap="round" />
-        <line x1="-2" y1="11" x2="-4" y2="17" stroke="#1A1917" strokeWidth="1.8" />
-        <line x1="4" y1="11" x2="6" y2="17" stroke="#1A1917" strokeWidth="1.8" />
+        {/* Tail */}
+        <path d="M-12 3 L-22 -1 L-20 6 L-11 7 Z" fill="#7C5138" stroke="#2B1C14" strokeWidth="1.8" strokeLinejoin="round" />
+        {/* Plump cream robin body */}
+        <path d="M-12 2 C-12 -10 -4 -15 6 -13 C13 -11 15 -2 12 6 C9 12 0 13 -7 10 C-11 8 -12 5 -12 2 Z" fill="#FBF5EA" stroke="#2B1C14" strokeWidth="1.9" strokeLinejoin="round" />
+        {/* Chestnut cap & back */}
+        <path d="M-12 2 C-12 -10 -4 -15 6 -13 C10 -12 12 -9 13 -6 C6 -5 0 -1 -5 4 C-8 6 -11 6 -12 2 Z" fill="#966346" stroke="#2B1C14" strokeWidth="1.5" strokeLinejoin="round" />
+        {/* Red-orange breast */}
+        <path d="M1 -4 C4 -7 9 -7 13 -5 C15 1 12 7 7 9 C2 11 -2 8 -2 3 C-2 0 -1 -2 1 -4 Z" fill="#E06243" opacity="0.92" />
+        {/* Wing */}
+        <path d="M-2 -1 C-6 -8 -10 -12 -14 -10 C-14 -5 -10 1 -5 3 Z" fill="#B07A57" stroke="#2B1C14" strokeWidth="1.6" strokeLinejoin="round" />
+        {/* Beak */}
+        <path d="M13 -6 L21 -4 L13 -1.5 Z" fill="#3B241A" stroke="#2B1C14" strokeWidth="1.3" strokeLinejoin="round" />
+        {/* Eye */}
+        <circle cx="8" cy="-7" r="2" fill="#231712" />
+        <circle cx="7.4" cy="-7.6" r="0.7" fill="#FFFFFF" />
+        {/* Legs */}
+        <line x1="-2" y1="11" x2="-4" y2="17" stroke="#2B1C14" strokeWidth="1.8" strokeLinecap="round" />
+        <line x1="4" y1="11" x2="6" y2="17" stroke="#2B1C14" strokeWidth="1.8" strokeLinecap="round" />
       </g>
     );
   }
@@ -493,7 +505,7 @@ function WardrobeItemIcon({ slot, value }: { slot: SlotKey; value: string }) {
         <g>
           <path d="M16 14 Q34 8 52 14 L58 28 L49 30 L48 44 H20 L19 30 L10 28 Z" fill="#FFFDF7" stroke="#1A1917" strokeWidth="2" strokeLinejoin="round" />
           <rect x="20" y="12" width="28" height="32" rx="4" fill="#1F3B63" stroke="#1A1917" strokeWidth="1.8" />
-          <text x="34" y="33" fontSize="14" fontWeight="bold" fill="#F4C430" textAnchor="middle">S</text>
+          <text x="34" y="33" fontSize="14" fontWeight="bold" fill="#F4C430" textAnchor="middle">B</text>
         </g>
       )}
       {value === 'jersey' && (
@@ -540,7 +552,7 @@ function SnoopyStageSvg({
       viewBox="0 0 380 340"
       className="w-full h-full select-none"
       role="img"
-      aria-label="Snoopy dressed up in your chosen outfit"
+      aria-label="Barnaby dressed up in your chosen outfit"
     >
       {/* Sky */}
       <rect x="0" y="0" width="380" height="340" fill={bg.sky} />
@@ -630,42 +642,48 @@ function SnoopyStageSvg({
           />
         )}
 
-        {/* Tail */}
+        {/* Tail — feathered chestnut cocker spaniel tail */}
         <path
-          d="M158 232 C132 222 132 204 140 198 C148 206 154 218 164 226 Z"
-          fill="#FFFDF7"
-          stroke="#1A1917"
+          d="M158 232 C131 220 129 200 138 193 C147 201 153 214 165 224 Z"
+          fill="#C26A3B"
+          stroke="#2B1C14"
           strokeWidth="2.5"
           strokeLinejoin="round"
         />
+        <path d="M138 202 C142 212 148 220 156 226" stroke="#8C431E" strokeWidth="1.5" strokeLinecap="round" opacity="0.65" />
 
-        {/* Paws / Feet */}
-        <ellipse cx="174" cy="276" rx="21" ry="10.5" fill="#FFFDF7" stroke="#1A1917" strokeWidth="2.6" />
-        <path d="M160 278 V272 M167 280 V273" stroke="#1A1917" strokeWidth="1.7" strokeLinecap="round" />
-        <ellipse cx="209" cy="276" rx="23" ry="10.5" fill="#FFFDF7" stroke="#1A1917" strokeWidth="2.6" />
-        <path d="M217 280 V273 M225 278 V272" stroke="#1A1917" strokeWidth="1.7" strokeLinecap="round" />
+        {/* Paws / Feet with soft cream toes */}
+        <ellipse cx="174" cy="276" rx="21" ry="10.5" fill="#C26A3B" stroke="#2B1C14" strokeWidth="2.6" />
+        <ellipse cx="164" cy="277" rx="8" ry="6" fill="#F9EFE0" />
+        <path d="M160 278 V272 M167 280 V273" stroke="#2B1C14" strokeWidth="1.7" strokeLinecap="round" />
+        <ellipse cx="209" cy="276" rx="23" ry="10.5" fill="#C26A3B" stroke="#2B1C14" strokeWidth="2.6" />
+        <ellipse cx="220" cy="277" rx="9" ry="6" fill="#F9EFE0" />
+        <path d="M217 280 V273 M225 278 V272" stroke="#2B1C14" strokeWidth="1.7" strokeLinecap="round" />
 
         {/* Back Arm */}
         <path
           d="M168 185 C144 196 142 220 150 226 C158 230 166 220 166 206"
-          fill="#FFFDF7"
-          stroke="#1A1917"
+          fill="#C26A3B"
+          stroke="#2B1C14"
           strokeWidth="2.6"
           strokeLinecap="round"
         />
 
-        {/* Sculpted Torso */}
+        {/* Sculpted Warm Reddish-Brown Cocker Spaniel Torso */}
         <path
           d="M165 174 C150 198 150 248 168 264 C180 274 202 274 214 264 C232 248 230 198 214 174 Z"
-          fill="#FFFDF7"
-          stroke="#1A1917"
+          fill="#C26A3B"
+          stroke="#2B1C14"
           strokeWidth="2.8"
           strokeLinejoin="round"
         />
-        {/* Classic back spot */}
-        <ellipse cx="163" cy="216" rx="8.5" ry="16" fill="#1A1917" />
+        {/* Fluffy cream chest ruff */}
+        <path
+          d="M174 176 C171 196 175 218 190 224 C205 218 209 196 206 176 Z"
+          fill="#F9EFE0"
+        />
 
-        {/* Tailored Fitted Outfits Following Snoopy's Exact Torso Curve */}
+        {/* Tailored Fitted Outfits Following Barnaby's Exact Torso Curve */}
         {outfit.outfit === 'sweater' && (
           <g>
             <path
@@ -716,9 +734,9 @@ function SnoopyStageSvg({
             <circle cx="190" cy="192" r="2.6" fill="#FFFDF7" stroke="#1A1917" strokeWidth="1.2" />
             <circle cx="190" cy="208" r="2.6" fill="#FFFDF7" stroke="#1A1917" strokeWidth="1.2" />
             <circle cx="190" cy="224" r="2.6" fill="#FFFDF7" stroke="#1A1917" strokeWidth="1.2" />
-            {/* Gold Varsity S crest */}
+            {/* Gold Varsity B crest */}
             <text x="172" y="216" fontSize="16" fontWeight="bold" fontFamily="serif" fill="#F4C430" stroke="#1A1917" strokeWidth="0.6">
-              S
+              B
             </text>
             {/* Striped varsity bottom band */}
             <path d="M157 240 C176 248 204 248 223 240 L222 249 C204 256 176 256 158 249 Z" fill="#FFFDF7" stroke="#1A1917" strokeWidth="2" />
@@ -751,8 +769,8 @@ function SnoopyStageSvg({
               ? 'M216 186 C236 182 252 188 254 204 C254 214 240 218 220 206'
               : 'M216 186 C240 198 242 222 232 228 C222 232 216 218 218 206'
           }
-          fill={outfit.outfit === 'varsity' ? '#FFFDF7' : '#FFFDF7'}
-          stroke="#1A1917"
+          fill={outfit.outfit === 'varsity' ? '#FFFDF7' : '#C26A3B'}
+          stroke="#2B1C14"
           strokeWidth="2.6"
           strokeLinecap="round"
         />
@@ -795,31 +813,59 @@ function SnoopyStageSvg({
           <circle cx="192" cy="176" r="6" fill="#F4C430" stroke="#1A1917" strokeWidth="2" />
         )}
 
-        {/* Classic Expressive Snoopy Head */}
+        {/* Back Wavy Chestnut Ear */}
+        <path
+          d="M214 96 C230 106 240 132 235 156 C231 168 220 168 216 152 Z"
+          fill="#8A3E1D"
+          stroke="#2B1C14"
+          strokeWidth="2.2"
+          strokeLinejoin="round"
+        />
+
+        {/* Expressive Barnaby Cocker Spaniel Head */}
         <path
           d="M150 132 C142 96 176 74 206 86 C220 92 232 106 250 110 C272 114 276 138 258 152 C240 166 212 170 184 166 C164 162 154 150 150 132 Z"
-          fill="#FFFDF7"
-          stroke="#1A1917"
+          fill="#C26A3B"
+          stroke="#2B1C14"
           strokeWidth="2.8"
           strokeLinejoin="round"
         />
-        {/* Floppy Black Ear */}
+        {/* Warm cream snout / muzzle patch */}
         <path
-          d="M158 106 C142 118 134 150 144 166 C152 176 168 170 170 146 C171 128 166 112 158 106 Z"
-          fill="#1A1917"
+          d="M218 124 C236 116 266 116 268 134 C269 148 250 160 226 158 C210 156 206 138 218 124 Z"
+          fill="#F9EFE0"
+        />
+        {/* Long Wavy Chestnut Cocker Spaniel Ear */}
+        <path
+          d="M162 96 C140 104 128 128 132 149 C126 164 134 178 150 176 C164 174 172 156 171 136 C171 120 169 105 162 96 Z"
+          fill="#964724"
+          stroke="#2B1C14"
+          strokeWidth="2.5"
+          strokeLinejoin="round"
+        />
+        <path
+          d="M152 108 C142 122 144 138 139 152 C137 160 143 166 149 166"
+          stroke="#5E2912"
+          strokeWidth="1.8"
+          strokeLinecap="round"
+          opacity="0.72"
+          fill="none"
         />
         {/* Glossy Round Nose */}
         <ellipse cx="264" cy="122" rx="10" ry="8" fill="#1A1917" />
-        <ellipse cx="261" cy="119" rx="3" ry="2" fill="#FFFFFF" opacity="0.7" />
-        {/* Warm Smile */}
-        <path d="M214 148 Q232 159 253 146" fill="none" stroke="#1A1917" strokeWidth="2.4" strokeLinecap="round" />
+        <ellipse cx="261" cy="119" rx="3" ry="2" fill="#FFFFFF" opacity="0.75" />
+        {/* Warm Happy Smile */}
+        <path d="M214 148 Q232 159 253 146" fill="none" stroke="#2B1C14" strokeWidth="2.4" strokeLinecap="round" />
 
-        {/* Eyes & Eyewear */}
+        {/* Big Glossy Eyes & Eyewear */}
         {outfit.eyewear === 'none' ? (
           <g>
-            <ellipse cx="206" cy="116" rx="4.2" ry="6.2" fill="#1A1917" />
-            <ellipse cx="220" cy="115" rx="3.4" ry="5.4" fill="#1A1917" />
-            <path d="M200 105 Q206 100 212 104" fill="none" stroke="#1A1917" strokeWidth="2" strokeLinecap="round" />
+            <ellipse cx="206" cy="116" rx="5.2" ry="6.8" fill="#231712" />
+            <circle cx="204.2" cy="113.5" r="2" fill="#FFFFFF" />
+            <ellipse cx="220" cy="115" rx="4.4" ry="6" fill="#231712" />
+            <circle cx="218.5" cy="112.8" r="1.6" fill="#FFFFFF" />
+            <path d="M198 104 Q206 99 213 103" fill="none" stroke="#5E2912" strokeWidth="2.1" strokeLinecap="round" />
+            <path d="M217 104 Q223 100 228 104" fill="none" stroke="#5E2912" strokeWidth="1.9" strokeLinecap="round" />
           </g>
         ) : (
           <g transform="translate(216, 117)">
@@ -827,7 +873,7 @@ function SnoopyStageSvg({
           </g>
         )}
 
-        {/* Fitted Hats Hugging Snoopy's Head */}
+        {/* Fitted Hats Hugging Barnaby's Head */}
         {outfit.hat !== 'none' && (
           <g transform={outfit.hat === 'cone' ? 'translate(188, 88) rotate(-10)' : outfit.hat === 'crown' ? 'translate(190, 84) rotate(-8)' : 'translate(188, 88)'}>
             <HatArtwork id={outfit.hat} />
@@ -876,7 +922,7 @@ export function SnoopyDressUpScene({
   const [activeTab, setActiveTab] = useState<TabId>('hat');
   const [pose, setPose] = useState<PoseId>('normal');
   const [bounceKey, setBounceKey] = useState(0);
-  const [quip, setQuip] = useState('Drag any piece right onto Snoopy — or tap to try it on!');
+  const [quip, setQuip] = useState('Drag any piece right onto Barnaby — or tap to try it on!');
   const [savedLooks, setSavedLooks] = useState<SavedLook[]>(() => loadSavedLooks());
   const [lookName, setLookName] = useState('');
   const [polaroidOpen, setPolaroidOpen] = useState(false);
@@ -1023,7 +1069,7 @@ export function SnoopyDressUpScene({
     });
     setBounceKey((k) => k + 1);
     setPose('dance');
-    setQuip('Surprise combo! Honestly, Snoopy pulls it off effortlessly.');
+    setQuip('Surprise combo! Honestly, Barnaby pulls it off effortlessly.');
   };
 
   const handleReset = () => {
@@ -1038,7 +1084,7 @@ export function SnoopyDressUpScene({
     });
     setPose('normal');
     setBounceKey((k) => k + 1);
-    setQuip('Back to classic everyday Snoopy.');
+    setQuip('Back to classic everyday Barnaby.');
   };
 
   const handleCyclePose = () => {
@@ -1074,7 +1120,7 @@ export function SnoopyDressUpScene({
       // ignore storage errors
     }
     playPartyPop();
-    setQuip(`Saved "${clean}" to Snoopy's closet!`);
+    setQuip(`Saved "${clean}" to Barnaby's closet!`);
   };
 
   const handleDeleteLook = (id: string) => {
@@ -1104,9 +1150,9 @@ export function SnoopyDressUpScene({
               : [];
 
   return (
-    <main className="min-h-screen px-4 py-6 sm:px-8 sm:py-8 animate-scene-enter">
-      <div className="max-w-6xl mx-auto flex flex-col gap-5">
-        <header className="flex flex-wrap items-center justify-between gap-4 border-b-2 border-[#1A1917] pb-3">
+    <main className="min-h-[100dvh] px-3.5 py-5 sm:px-8 sm:py-8 animate-scene-enter">
+      <div className="max-w-6xl mx-auto flex flex-col gap-4 sm:gap-5">
+        <header className="flex flex-wrap items-center justify-between gap-3 sm:gap-4 border-b-2 border-[#1A1917] pb-3">
           <button
             type="button"
             onClick={onBack}
@@ -1116,12 +1162,12 @@ export function SnoopyDressUpScene({
             <span>Back to Gifts</span>
           </button>
 
-          <div className="flex flex-wrap items-center gap-3">
-            <div className="inline-flex border-2 border-[#1A1917] bg-white shadow-[2px_2px_0px_#1A1917] overflow-hidden">
+          <div className="flex flex-wrap items-center gap-2.5 sm:gap-3 w-full sm:w-auto justify-between sm:justify-end">
+            <div className="inline-flex border-2 border-[#1A1917] bg-white shadow-[2px_2px_0px_#1A1917] overflow-hidden shrink-0">
               <button
                 type="button"
                 onClick={() => setStudioMode('outfits')}
-                className={`px-3.5 py-1.5 text-xs font-semibold cursor-pointer transition-colors ${
+                className={`px-3.5 py-2 text-xs font-semibold cursor-pointer transition-colors ${
                   studioMode === 'outfits'
                     ? 'bg-[#D93829] text-white'
                     : 'bg-white text-[#1A1917] hover:bg-[#FFF8DF]'
@@ -1132,7 +1178,7 @@ export function SnoopyDressUpScene({
               <button
                 type="button"
                 onClick={() => setStudioMode('stickers')}
-                className={`px-3.5 py-1.5 text-xs font-semibold border-l-2 border-[#1A1917] cursor-pointer transition-colors ${
+                className={`px-3.5 py-2 text-xs font-semibold border-l-2 border-[#1A1917] cursor-pointer transition-colors ${
                   studioMode === 'stickers'
                     ? 'bg-[#D93829] text-white'
                     : 'bg-white text-[#1A1917] hover:bg-[#FFF8DF]'
@@ -1141,7 +1187,7 @@ export function SnoopyDressUpScene({
                 Face Stickers
               </button>
             </div>
-            <h1 className="font-display text-2xl sm:text-3xl font-bold text-[#1A1917]">
+            <h1 className="font-display text-xl sm:text-3xl font-bold text-[#1A1917]">
               {studioMode === 'stickers' ? 'Barnaby Face Stickers' : 'Barnaby Dress-Up Studio'}
             </h1>
           </div>
@@ -1180,7 +1226,7 @@ export function SnoopyDressUpScene({
               />
               {activeDrag && (
                 <div className="absolute top-3 left-1/2 -translate-x-1/2 bg-[#FFFDF7]/95 border-2 border-[#1A1917] px-3 py-1 text-xs font-mono font-bold shadow-[2px_2px_0px_#1A1917] pointer-events-none">
-                  {overStage ? `Release to wear ${activeDrag.label}!` : 'Drag over Snoopy!'}
+                  {overStage ? `Release to wear ${activeDrag.label}!` : 'Drag over Barnaby!'}
                 </div>
               )}
             </div>
@@ -1233,7 +1279,7 @@ export function SnoopyDressUpScene({
           <aside className="lg:col-span-5 flex flex-col gap-5">
             <section className="comic-panel bg-[#FAF7F0] p-4 sm:p-5 flex flex-col gap-4">
               <p className="text-xs font-mono text-[#5C5852]">
-                Drag any piece directly onto Snoopy — or click it to wear right away.
+                Drag any piece directly onto Barnaby — or click it to wear right away.
               </p>
 
               <div className="grid grid-cols-3 gap-1.5">
@@ -1392,13 +1438,13 @@ export function SnoopyDressUpScene({
             <div
               role="dialog"
               aria-modal="true"
-              aria-label="Snoopy Polaroid Snapshot"
+              aria-label="Barnaby Polaroid Snapshot"
               onClick={() => setPolaroidOpen(false)}
-              className="fixed inset-0 z-[60] bg-[#1A1917]/75 flex items-center justify-center p-4"
+              className="fixed inset-0 z-[60] bg-[#1A1917]/75 flex items-center justify-center p-4 overflow-y-auto"
             >
               <div
                 onClick={(e) => e.stopPropagation()}
-                className="bg-[#FFFDF7] border-2 border-[#1A1917] shadow-[8px_8px_0px_#1A1917] p-4 pb-6 max-w-sm w-full relative animate-letter-unfold"
+                className="bg-[#FFFDF7] border-2 border-[#1A1917] shadow-[8px_8px_0px_#1A1917] p-3.5 pb-5 sm:p-4 sm:pb-6 max-w-sm w-full max-h-[90dvh] overflow-y-auto relative animate-letter-unfold my-auto"
               >
                 <button
                   type="button"
@@ -1448,7 +1494,7 @@ export function SnoopyDressUpScene({
                     : `Styled for ${labelFor}`}
                 </p>
                 <p className="text-xs font-mono text-[#5C5852] text-center mt-0.5">
-                  The Beagle Post Studio · Dec 25 Edition
+                  Holiday Post Studio · Dec 25 Edition
                 </p>
               </div>
             </div>,

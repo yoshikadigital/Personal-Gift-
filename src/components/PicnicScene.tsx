@@ -105,7 +105,7 @@ export function PicnicScene({
                       left: `${item.position.x}%`,
                       top: `${item.position.y}%`,
                     }}
-                    className={`-translate-x-1/2 -translate-y-1/2 absolute px-2.5 py-1 border-2 border-[#1A1917] font-hand text-sm sm:text-base leading-none whitespace-nowrap transition-transform cursor-pointer ${
+                    className={`-translate-x-1/2 -translate-y-1/2 absolute px-2 py-0.5 sm:px-2.5 sm:py-1 border-2 border-[#1A1917] font-hand text-xs sm:text-base leading-none whitespace-nowrap transition-transform cursor-pointer ${
                       active
                         ? 'bg-[#D93829] text-white scale-105 shadow-[3px_3px_0px_#1A1917] z-20'
                         : 'bg-[#FAF7F0]/95 text-[#1A1917] hover:bg-[#F4C430] shadow-[2px_2px_0px_#1A1917] z-10'
